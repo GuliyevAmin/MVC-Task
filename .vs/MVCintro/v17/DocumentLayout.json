@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\quliy\\source\\repos\\MVCtask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|c:\\users\\quliy\\source\\repos\\mvctask\\mvcintro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|solutionrelative:mvcintro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|c:\\users\\quliy\\source\\repos\\mvctask\\mvcintro\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|solutionrelative:mvcintro\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|c:\\users\\quliy\\source\\repos\\mvctask\\mvcintro\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|solutionrelative:mvcintro\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|c:\\users\\quliy\\source\\repos\\mvctask\\mvcintro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|solutionrelative:mvcintro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|c:\\users\\quliy\\source\\repos\\mvctask\\mvcintro\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C480844B-1EC1-4FBA-AA06-8EBCFD964A95}|MVCintro\\MVCintro.csproj|solutionrelative:mvcintro\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCintro\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MVCintro\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T19:32:57.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVCintro\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVCintro\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T19:31:52.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCintro\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCintro\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T19:26:19.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCintro\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCintro\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T19:05:18.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Program.cs",
+              "RelativeDocumentMoniker": "MVCintro\\Program.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\MVCtask\\MVCintro\\Program.cs",
+              "RelativeToolTip": "MVCintro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:52:07.689Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
